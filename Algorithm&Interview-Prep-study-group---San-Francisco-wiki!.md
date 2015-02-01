@@ -16,7 +16,6 @@ To conduct this study group, it's best to have:
 
 ----
 
-
 **Tools and Resources**
 
 	* Online invitation (ex. [http://www.meetup.com/Women-Who-Code-SF/events/203354282/])
@@ -28,7 +27,6 @@ To conduct this study group, it's best to have:
     * Algorithm exercises website (ex. [http://meetupresources.herokuapp.com/index.html])
     * Interview Questions samples: (ex. [http://www.ocf.berkeley.edu/~kelu/interviews/questions.html])
     
-
 ---
 
 **Group Division**
@@ -44,7 +42,6 @@ This format is also very friendly to drop in attendees who are unable to join ev
 **Attendees**
 
 We welcome any women who are interested in learning about algorithms and preparing, practicing interview questions.  We aim to help and provide a supportive workspace.
-
 
 ----
 
@@ -83,7 +80,6 @@ This event is intended to be exclusively open for people who identify as women -
 * You can recruit outside speakers to give short presentations related to your group's focus topic and also encourage members themselves to present something new they've learned or share projects they are working on. Try to vary the level of talks from beginner to more intermediate or advanced. Keep the presentation short and informal however so the focus of the group is on self-paced study time.
 
 * During study time, encourage members to speak up and help each other if they get stuck. Allow members to study as they wish using the materials of their choice or to work on personal projects. Members can either study independently or join the small groups to work together as they prefer.
-
 
 ----
 
