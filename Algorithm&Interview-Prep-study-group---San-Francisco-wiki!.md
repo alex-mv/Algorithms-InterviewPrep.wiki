@@ -14,8 +14,8 @@ To conduct this study group, it's best to have:
 * White Boarding group Lead - Leader who facilities the group that practices interview questions in the white board. This group is divided in mini groups depending on the programming language
 * Soft Kills Interview group Lead  - Leader who facilities practicing interviewing with soft skills questions.  This group varies depending on the demand
 
-
 ----
+
 
 **Tools and Resources**
 
@@ -32,18 +32,19 @@ To conduct this study group, it's best to have:
 ---
 
 **Group Division**
+
 	* The algorithm video/discuss class
 	* The white board group practice (mini-groups are divided by specific language
         * The behavioral/values interview prep questions/answer
 
- + (*)This format is also very friendly to drop in attendees who are unable to join every week or to people who need to drop out from the group for a time due to other commitments but want to rejoin at any point in the future without feeling too left behind.
+This format is also very friendly to drop in attendees who are unable to join every week or to people who need to drop out from the group for a time due to other commitments but want to rejoin at any point in the future without feeling too left behind.
 
 ----
 
 **Attendees**
 
 We welcome any women who are interested in learning about algorithms and preparing, practicing interview questions.  We aim to help and provide a supportive workspace.
-***
+
 
 ----
 
