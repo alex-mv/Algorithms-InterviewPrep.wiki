@@ -7,6 +7,7 @@ If you're looking to run a Women Who Code Algorithm and Interview Prep Study Gro
 **Requirements**
 
 To conduct this study group, it's best to have:
+
 * Algorithm & Interview Prep Lead(s) - Leaders who have experience interviewing or going through tech interviews and who are willing to commit to plan and facilitate this study group:
 
 * Video-Study group Lead - Leader who facilitates the group who studies algorithms by watching video's series or an online class such a Coursera.
