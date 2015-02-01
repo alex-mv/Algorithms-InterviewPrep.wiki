@@ -7,7 +7,8 @@ If you're looking to run a Women Who Code Algorithm and Interview Prep Study Gro
 **Requirements**
 
 To conduct this study group, it's best to have:
-* Algorithm & Interview Prep Lead(s) - Leaders who have experience interviewing or going through tech interviews and who are willing to commit to plan and facilitate this study group
+* Algorithm & Interview Prep Lead(s) - Leaders who have experience interviewing or going through tech interviews and who are willing to commit to plan and facilitate this study group:
+
 * Video-Study group Lead - Leader who facilitates the group who studies algorithms by watching video's series or an online class such a Coursera.
 * White Boarding group Lead - Leader who facilities the group that practices interview questions in the white board. This group is divided in mini groups depending on the programming language
 * Soft Kills Interview group Lead  - Leader who facilities practicing interviewing with soft skills questions.  This group varies depending on the demand
