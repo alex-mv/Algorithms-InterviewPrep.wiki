@@ -18,22 +18,22 @@ To conduct this study group, it's best to have:
 
 **Tools and Resources**
 
-	* Online invitation (ex. [http://www.meetup.com/Women-Who-Code-SF/events/203354282/])
-	* Location:
+ * Online invitation (ex. [http://www.meetup.com/Women-Who-Code-SF/events/203354282/])
+ * Location:
 		An office space with enough rooms or space to host 3+ groups in the same time (The algorithm video/discuss class, the white board group practice (mini-groups are divided by specific language) and the behavioral/values interview prep questions/answer) 
-	* White Boards 
-	* Projector
-    * Speaker system
-    * Algorithm exercises website (ex. [http://meetupresources.herokuapp.com/index.html])
-    * Interview Questions samples: (ex. [http://www.ocf.berkeley.edu/~kelu/interviews/questions.html])
+ * White Boards 
+ * Projector
+ * Speaker system
+ * Algorithm exercises website (ex. [http://meetupresources.herokuapp.com/index.html])
+ * Interview Questions samples: (ex. [http://www.ocf.berkeley.edu/~kelu/interviews/questions.html])
     
 ---
 
 **Group Division**
 
-	* The algorithm video/discuss class
-	* The white board group practice (mini-groups are divided by specific language
-        * The behavioral/values interview prep questions/answer
+ * The algorithm video/discuss class
+ * The white board group practice (mini-groups are divided by specific language
+ * The behavioral/values interview prep questions/answer
 
 This format is also very friendly to drop in attendees who are unable to join every week or to people who need to drop out from the group for a time due to other commitments but want to rejoin at any point in the future without feeling too left behind.
 
