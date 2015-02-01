@@ -24,7 +24,7 @@ To conduct this study group, it's best to have:
  * White Boards 
  * Projector
  * Speaker system
- * Algorithm exercises website (ex. [http://meetupresources.herokuapp.com/index.html])
+ * Algorithm exercises website (ex. [http://meetupresources.herokuapp.com/index.html] ) (http://meetupresources.herokuapp.com/index.html)])
  * Interview Questions samples: (ex. [http://www.ocf.berkeley.edu/~kelu/interviews/questions.html])
     
 ---
