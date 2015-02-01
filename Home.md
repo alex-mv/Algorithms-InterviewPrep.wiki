@@ -1,4 +1,4 @@
-## Welcome to the Algorithm&Interview Prep study group wiki!
+## Welcome to the Algorithm&Interview Prep San Francisco study group wiki!
 
 If you're looking to run a Women Who Code Algorithm and Interview Prep Study Group like we do in San Francisco, you've come to the right place.
 
