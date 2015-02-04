@@ -1,6 +1,6 @@
-## Welcome to the Algorithm&Interview Prep study group wiki - **Choose Your Own Adventure Format **
+## Welcome to the Algorithm&Interview Prep study group wiki - ** Choose Your Own Adventure Format **
 
-If you're looking to run a Women Who Code Algorithm and Interview Prep Study Group like we do in San Francisco, you've come to the right place.
+If you're looking to run a Women Who Code Algorithm and Interview Prep Study Group where you can offer options such as video study group for algorithms, white boarding interview prep and soft skills group or pair programming, you've come to the right place.
 
 ----
 
