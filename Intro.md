@@ -6,4 +6,4 @@ This [repo](https://github.com/WomenWhoCode/Algorithms-InterviewPrep) contains i
 
 There are several formats how this study group is being run:
 * [Choose Your Own Adventure Format](https://github.com/WomenWhoCode/Algorithms-InterviewPrep/wiki)
-* [8-week Crash Course]
+* [Practice Your Whiteboard Skills]
